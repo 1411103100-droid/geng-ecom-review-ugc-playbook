@@ -2,15 +2,18 @@
 name: 耿志勇评价买家秀问大家全链路打法
 slug: geng-ecom-review-ugc-playbook
 displayName: 耿志勇评价买家秀问大家全链路打法
-version: 1.0.0
+version: 1.0.1
 summary: 把评价、买家秀、问大家做成信任资产的全链路执行手册：20/50/80分标准、差评24小时闭环、合规公开回复、回购标签与灰产红线。
 description: >-
   评价怎么运营、买家秀怎么做、问大家怎么预埋与回答、差评怎么回复、中差评24小时闭环、合规公开回复三件套、超级评价标准、带图真实占比考核、回购标签、五类灰产红线、评价反哺详情页与选品、评价KPI怎么定。用户说「评价差」「差评回复」「买家秀」「问大家」「信任资产」「评价考核」时自动调用。
   不触发：与电商无关的通用文书、纯财务审计、单句闲聊。
   作者微信号 MingJian_161。
-tags: [电商运营, 评价管理, 买家秀, 问大家, 口碑转化]
+
 license: MIT
+tags: [电商运营, 电商, 评价管理, 买家秀, 问大家, 差评回复, 口碑转化, 信任资产, 用户评价, 评价运营, ecommerce reviews, UGC]
 category: business-ops
+subCategories: [biz-ecommerce, biz-user-ops, biz-sales]
+iconUrl: https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/878113/9acf2f381ba2435b8d3818e5909561ed.png
 ---
 
 ## 一、什么时候自动调用
