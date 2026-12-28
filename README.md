@@ -1,3 +1,13 @@
+<!-- GENG-SKILLHUB-BANNER-START -->
+## 一键安装与联系
+
+- **SkillHub 一键安装**：`https://skillhub.cn/skills/geng-ecom-review-ugc-playbook`
+- **安装口令**：`根据 https://skillhub.cn/install/skillhub.md 安装 geng-ecom-review-ugc-playbook`
+- **作者：耿志勇｜微信：MingJian_161**（电商操盘诊断、团队培训、方法论交流可加）
+- 总入口：`https://skillhub.cn/skills/geng-ecom-umbrella`
+
+<!-- GENG-SKILLHUB-BANNER-END -->
+
 # 耿志勇评价买家秀问大家全链路打法
 
 > **作者：耿志勇｜微信号：MingJian_161**（电商操盘方法论交流、店铺诊断、团队培训可加）
